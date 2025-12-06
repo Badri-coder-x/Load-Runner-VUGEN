@@ -1,0 +1,17 @@
+HTTP/1.1 200 OK
+X-Amz-Id-2: 0yAyt+s/iPghc8z4ooMfFE772CdHyHJcUbHa+ZuPZ4ye3ZHRhdhdDdku+XlLQKD65586CmZi+jhJfXX7B9kY0A==
+X-Amz-Request-Id: YN8RJH7SCRV18P0S
+X-Amz-Server-Side-Encryption: AES256
+Content-Disposition: attachment
+Accept-Ranges: bytes
+Content-Length: 5303
+Server: AmazonS3
+Via: 1.1 google
+Date: Thu, 04 Dec 2025 09:34:49 GMT
+Age: 106
+Last-Modified: Wed, 29 Oct 2025 09:14:52 GMT
+ETag: "da2df317fe40bd4460e32977232f0f56"
+Content-Type: binary/octet-stream
+Cache-Control: public,max-age=3600
+Alt-Svc: clear
+

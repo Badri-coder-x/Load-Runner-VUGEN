@@ -1,0 +1,16 @@
+[t4]
+SnapshotXmlFile=snapshot_5.xml
+ContentType=DummyContentType
+StepName=Custom Request: ocsp.digicert.com
+Total=2
+FileName1=t4.UNK
+FileName2=t1_1_remote-settings.UNK
+RequestHeaderFile=t4_RequestHeader.txt
+SaveSnapshotResources=1
+ResponseHeaderFile=t4_ResponseHeader.txt
+RawStepEndTime=1764841525853
+RawStepName=ocsp.digicert.com
+RequestBodyFile=t4_RequestBody.txt
+RawStepStartTime=1764841504746
+URL1=http://ocsp.digicert.com/
+URL2=https://content-signature-2.cdn.mozilla.net/g/chains/202402/remote-settings.content-signature.mozilla.org-2025-12-18-09-14-51.chain

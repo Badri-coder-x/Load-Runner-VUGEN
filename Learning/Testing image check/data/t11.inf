@@ -1,0 +1,15 @@
+[t11]
+FileName1=t11.htm
+URL1=https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+Total=3
+RequestHeaderFile=t11_RequestHeader.txt
+RequestBodyFile=NONE
+ResponseHeaderFile=t11_ResponseHeader.txt
+ContentType=text/html
+SnapshotXmlFile=snapshot_11.xml
+FileName2=t11_chunk-vendors.css
+URL2=https://opensource-demo.orangehrmlive.com/web/dist/css/chunk-vendors.css?v=1721393199309
+FileName3=t11_app.css
+URL3=https://opensource-demo.orangehrmlive.com/web/dist/css/app.css?v=1721393199309
+[ProtocolInfo]
+ProtocolId=QTWeb

@@ -1,0 +1,36 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 9.00
+# Visual Studio 2005
+# SharpDevelop 4.1.3.0
+Project("58F79C04-A0AA-4E20-95F6-4BABD731674A") = "Demowebshop Image check", "..\Demowebshop Image check\Demowebshop Image check.usr", "58F79C04-A0AA-4E20-95F6-4BABD731674A"
+	ProjectSection(CustomLoading) = Data
+		Token = PD94bWwgdmVyc2lvbj0iMS4wIj8+DQo8UGVyc2lzdGVuY2VUb2tlbj4NCiAgPExvYWREYXRhPkM6XFVzZXJzXEFkbWluaXN0cmF0b3JcRG9jdW1lbnRzXFZ1R2VuXFNjcmlwdHNcRGVtb3dlYnNob3AgSW1hZ2UgY2hlY2tcRGVtb3dlYnNob3AgSW1hZ2UgY2hlY2sudXNyPC9Mb2FkRGF0YT4NCiAgPEZpbGVzPg0KICAgIDxGaWxlPkM6XFVzZXJzXEFkbWluaXN0cmF0b3JcRG9jdW1lbnRzXFZ1R2VuXFNjcmlwdHNcRGVtb3dlYnNob3AgSW1hZ2UgY2hlY2tcRGVtb3dlYnNob3AgSW1hZ2UgY2hlY2sudXNyPC9GaWxlPg0KICA8L0ZpbGVzPg0KICA8TW9kaWZpZWQ+MjAyNS0xMi0wNFQxNDoxNjo0NC4yODY5NjcrMDU6MzA8L01vZGlmaWVkPg0KPC9QZXJzaXN0ZW5jZVRva2VuPg__
+	EndProjectSection
+	ProjectSection(ExpandInVugen) = Data
+		Value = True
+	EndProjectSection
+EndProject
+Project("CE6C1BE5-7FAD-47B2-BD3A-0967601720CD") = "Testing image check", "Testing image check\Testing image check.usr", "CE6C1BE5-7FAD-47B2-BD3A-0967601720CD"
+	ProjectSection(CustomLoading) = Data
+		Token = PD94bWwgdmVyc2lvbj0iMS4wIj8+DQo8UGVyc2lzdGVuY2VUb2tlbj4NCiAgPExvYWREYXRhPkM6XFVzZXJzXEFkbWluaXN0cmF0b3JcRG9jdW1lbnRzXFZ1R2VuXFNjcmlwdHNcTGVhcm5pbmdcVGVzdGluZyBpbWFnZSBjaGVja1xUZXN0aW5nIGltYWdlIGNoZWNrLnVzcjwvTG9hZERhdGE+DQogIDxGaWxlcz4NCiAgICA8RmlsZT5UZXN0aW5nIGltYWdlIGNoZWNrLnVzcjwvRmlsZT4NCiAgPC9GaWxlcz4NCiAgPE1vZGlmaWVkPjIwMjUtMTItMDRUMTU6MTc6NDIuNjEwODU1OCswNTozMDwvTW9kaWZpZWQ+DQo8L1BlcnNpc3RlbmNlVG9rZW4+
+	EndProjectSection
+	ProjectSection(ExpandInVugen) = Data
+		Value = True
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		58F79C04-A0AA-4E20-95F6-4BABD731674A.Debug|Any CPU.Build.0 = Debug|Any CPU
+		58F79C04-A0AA-4E20-95F6-4BABD731674A.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		58F79C04-A0AA-4E20-95F6-4BABD731674A.Release|Any CPU.Build.0 = Release|Any CPU
+		58F79C04-A0AA-4E20-95F6-4BABD731674A.Release|Any CPU.ActiveCfg = Release|Any CPU
+		CE6C1BE5-7FAD-47B2-BD3A-0967601720CD.Debug|Any CPU.Build.0 = Debug|Any CPU
+		CE6C1BE5-7FAD-47B2-BD3A-0967601720CD.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		CE6C1BE5-7FAD-47B2-BD3A-0967601720CD.Release|Any CPU.Build.0 = Release|Any CPU
+		CE6C1BE5-7FAD-47B2-BD3A-0967601720CD.Release|Any CPU.ActiveCfg = Release|Any CPU
+	EndGlobalSection
+EndGlobal

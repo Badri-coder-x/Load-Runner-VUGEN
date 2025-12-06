@@ -1,0 +1,15 @@
+[t13]
+FileName1=t13.txt
+URL1=https://incoming.telemetry.mozilla.org/submit/firefox-desktop/events/1/8a1560f7-9ef6-498b-b825-d9f6f51cc973
+Total=3
+RequestHeaderFile=t13_RequestHeader.txt
+RequestBodyFile=t13_RequestBody.txt
+ResponseHeaderFile=t13_ResponseHeader.txt
+ContentType=text/plain
+SnapshotXmlFile=snapshot_13.xml
+FileName2=t13_favicon.html
+URL2=https://opensource-demo.orangehrmlive.com/web/dist/favicon.ico?v=1721393199309
+FileName3=t13_chunk-vendors.html
+URL3=https://opensource-demo.orangehrmlive.com/web/dist/js/chunk-vendors.js?v=1721393199309
+[ProtocolInfo]
+ProtocolId=QTWeb

@@ -1,0 +1,9 @@
+HTTP/1.1 200 OK
+Content-Type: application/ocsp-response
+Content-Length: 5
+Cache-Control: max-age=93
+Expires: Thu, 04 Dec 2025 09:46:38 GMT
+Date: Thu, 04 Dec 2025 09:45:05 GMT
+Connection: keep-alive
+Akamai-GRN: 0.37392017.1764841505.153ee497
+

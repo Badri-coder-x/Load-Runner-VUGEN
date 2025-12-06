@@ -1,0 +1,24 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 9.00
+# Visual Studio 2005
+# SharpDevelop 4.1.3.0
+Project("752F62A4-64EB-41A1-BFCF-ADDCDB80340F") = "Controlled action loop", "..\Controlled action loop\Controlled action loop.usr", "752F62A4-64EB-41A1-BFCF-ADDCDB80340F"
+	ProjectSection(CustomLoading) = Data
+		Token = PD94bWwgdmVyc2lvbj0iMS4wIj8+DQo8UGVyc2lzdGVuY2VUb2tlbj4NCiAgPExvYWREYXRhPkM6XFVzZXJzXEFkbWluaXN0cmF0b3JcRG9jdW1lbnRzXFZ1R2VuXFNjcmlwdHNcQ29udHJvbGxlZCBhY3Rpb24gbG9vcFxDb250cm9sbGVkIGFjdGlvbiBsb29wLnVzcjwvTG9hZERhdGE+DQogIDxGaWxlcz4NCiAgICA8RmlsZT5DOlxVc2Vyc1xBZG1pbmlzdHJhdG9yXERvY3VtZW50c1xWdUdlblxTY3JpcHRzXENvbnRyb2xsZWQgYWN0aW9uIGxvb3BcQ29udHJvbGxlZCBhY3Rpb24gbG9vcC51c3I8L0ZpbGU+DQogIDwvRmlsZXM+DQogIDxNb2RpZmllZD4yMDI1LTEyLTA2VDEwOjMyOjAxLjI4MjkyNDUrMDU6MzA8L01vZGlmaWVkPg0KPC9QZXJzaXN0ZW5jZVRva2VuPg__
+	EndProjectSection
+	ProjectSection(ExpandInVugen) = Data
+		Value = True
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		752F62A4-64EB-41A1-BFCF-ADDCDB80340F.Debug|Any CPU.Build.0 = Debug|Any CPU
+		752F62A4-64EB-41A1-BFCF-ADDCDB80340F.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		752F62A4-64EB-41A1-BFCF-ADDCDB80340F.Release|Any CPU.Build.0 = Release|Any CPU
+		752F62A4-64EB-41A1-BFCF-ADDCDB80340F.Release|Any CPU.ActiveCfg = Release|Any CPU
+	EndGlobalSection
+EndGlobal

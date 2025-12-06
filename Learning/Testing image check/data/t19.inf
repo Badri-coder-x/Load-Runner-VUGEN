@@ -1,0 +1,11 @@
+[t19]
+FileName1=t19.txt
+URL1=https://incoming.telemetry.mozilla.org/submit/firefox-desktop/health/1/41c9dcdf-076b-4bd0-869e-d595ef8d1861
+Total=1
+RequestHeaderFile=t19_RequestHeader.txt
+RequestBodyFile=t19_RequestBody.txt
+ResponseHeaderFile=t19_ResponseHeader.txt
+ContentType=text/plain
+SnapshotXmlFile=snapshot_19.xml
+[ProtocolInfo]
+ProtocolId=QTWeb

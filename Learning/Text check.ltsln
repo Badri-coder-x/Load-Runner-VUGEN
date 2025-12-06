@@ -1,0 +1,48 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 9.00
+# Visual Studio 2005
+# SharpDevelop 4.1.3.0
+Project("3F861D26-AAFD-4F0C-88DE-95DB788DFFD6") = "Blazedemo text check 1", "..\Blazedemo text check 1\Blazedemo text check 1.usr", "3F861D26-AAFD-4F0C-88DE-95DB788DFFD6"
+	ProjectSection(CustomLoading) = Data
+		Token = PD94bWwgdmVyc2lvbj0iMS4wIj8+DQo8UGVyc2lzdGVuY2VUb2tlbj4NCiAgPExvYWREYXRhPkM6XFVzZXJzXEFkbWluaXN0cmF0b3JcRG9jdW1lbnRzXFZ1R2VuXFNjcmlwdHNcQmxhemVkZW1vIHRleHQgY2hlY2sgMVxCbGF6ZWRlbW8gdGV4dCBjaGVjayAxLnVzcjwvTG9hZERhdGE+DQogIDxGaWxlcz4NCiAgICA8RmlsZT5DOlxVc2Vyc1xBZG1pbmlzdHJhdG9yXERvY3VtZW50c1xWdUdlblxTY3JpcHRzXEJsYXplZGVtbyB0ZXh0IGNoZWNrIDFcQmxhemVkZW1vIHRleHQgY2hlY2sgMS51c3I8L0ZpbGU+DQogIDwvRmlsZXM+DQogIDxNb2RpZmllZD4yMDI1LTEyLTA0VDEyOjA3OjE5LjAzNjYwNTgrMDU6MzA8L01vZGlmaWVkPg0KPC9QZXJzaXN0ZW5jZVRva2VuPg__
+	EndProjectSection
+	ProjectSection(ExpandInVugen) = Data
+		Value = True
+	EndProjectSection
+EndProject
+Project("2C0E5C3A-290A-4310-913F-007B55BD9AEF") = "demowebshop text check 1", "..\demowebshop text check 1\demowebshop text check 1.usr", "2C0E5C3A-290A-4310-913F-007B55BD9AEF"
+	ProjectSection(CustomLoading) = Data
+		Token = PD94bWwgdmVyc2lvbj0iMS4wIj8+DQo8UGVyc2lzdGVuY2VUb2tlbj4NCiAgPExvYWREYXRhPkM6XFVzZXJzXEFkbWluaXN0cmF0b3JcRG9jdW1lbnRzXFZ1R2VuXFNjcmlwdHNcZGVtb3dlYnNob3AgdGV4dCBjaGVjayAxXGRlbW93ZWJzaG9wIHRleHQgY2hlY2sgMS51c3I8L0xvYWREYXRhPg0KICA8RmlsZXM+DQogICAgPEZpbGU+QzpcVXNlcnNcQWRtaW5pc3RyYXRvclxEb2N1bWVudHNcVnVHZW5cU2NyaXB0c1xkZW1vd2Vic2hvcCB0ZXh0IGNoZWNrIDFcZGVtb3dlYnNob3AgdGV4dCBjaGVjayAxLnVzcjwvRmlsZT4NCiAgPC9GaWxlcz4NCiAgPE1vZGlmaWVkPjIwMjUtMTItMDRUMTI6MTU6MDMuOTU5OTQyMSswNTozMDwvTW9kaWZpZWQ+DQo8L1BlcnNpc3RlbmNlVG9rZW4+
+	EndProjectSection
+	ProjectSection(ExpandInVugen) = Data
+		Value = True
+	EndProjectSection
+EndProject
+Project("2B31D0CC-D55F-47A3-99B8-250E06E2082B") = "EmployeeDirectory text check 1", "..\EmployeeDirectory text check 1\EmployeeDirectory text check 1.usr", "2B31D0CC-D55F-47A3-99B8-250E06E2082B"
+	ProjectSection(CustomLoading) = Data
+		Token = PD94bWwgdmVyc2lvbj0iMS4wIj8+DQo8UGVyc2lzdGVuY2VUb2tlbj4NCiAgPExvYWREYXRhPkM6XFVzZXJzXEFkbWluaXN0cmF0b3JcRG9jdW1lbnRzXFZ1R2VuXFNjcmlwdHNcRW1wbG95ZWVEaXJlY3RvcnkgdGV4dCBjaGVjayAxXEVtcGxveWVlRGlyZWN0b3J5IHRleHQgY2hlY2sgMS51c3I8L0xvYWREYXRhPg0KICA8RmlsZXM+DQogICAgPEZpbGU+QzpcVXNlcnNcQWRtaW5pc3RyYXRvclxEb2N1bWVudHNcVnVHZW5cU2NyaXB0c1xFbXBsb3llZURpcmVjdG9yeSB0ZXh0IGNoZWNrIDFcRW1wbG95ZWVEaXJlY3RvcnkgdGV4dCBjaGVjayAxLnVzcjwvRmlsZT4NCiAgPC9GaWxlcz4NCiAgPE1vZGlmaWVkPjIwMjUtMTItMDRUMTI6MTk6MDQuODM3MTc3NyswNTozMDwvTW9kaWZpZWQ+DQo8L1BlcnNpc3RlbmNlVG9rZW4+
+	EndProjectSection
+	ProjectSection(ExpandInVugen) = Data
+		Value = True
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		3F861D26-AAFD-4F0C-88DE-95DB788DFFD6.Debug|Any CPU.Build.0 = Debug|Any CPU
+		3F861D26-AAFD-4F0C-88DE-95DB788DFFD6.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		3F861D26-AAFD-4F0C-88DE-95DB788DFFD6.Release|Any CPU.Build.0 = Release|Any CPU
+		3F861D26-AAFD-4F0C-88DE-95DB788DFFD6.Release|Any CPU.ActiveCfg = Release|Any CPU
+		2C0E5C3A-290A-4310-913F-007B55BD9AEF.Debug|Any CPU.Build.0 = Debug|Any CPU
+		2C0E5C3A-290A-4310-913F-007B55BD9AEF.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		2C0E5C3A-290A-4310-913F-007B55BD9AEF.Release|Any CPU.Build.0 = Release|Any CPU
+		2C0E5C3A-290A-4310-913F-007B55BD9AEF.Release|Any CPU.ActiveCfg = Release|Any CPU
+		2B31D0CC-D55F-47A3-99B8-250E06E2082B.Debug|Any CPU.Build.0 = Debug|Any CPU
+		2B31D0CC-D55F-47A3-99B8-250E06E2082B.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		2B31D0CC-D55F-47A3-99B8-250E06E2082B.Release|Any CPU.Build.0 = Release|Any CPU
+		2B31D0CC-D55F-47A3-99B8-250E06E2082B.Release|Any CPU.ActiveCfg = Release|Any CPU
+	EndGlobalSection
+EndGlobal

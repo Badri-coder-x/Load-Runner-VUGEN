@@ -1,0 +1,9 @@
+-+
+-DCCI
+-D_IDA_XL
+-DWINNT
+-IC:\Users\Administrator\Documents\VuGen\Scripts\OrangeHRM image check
+-IC:\Program Files (x86)\Micro Focus\LoadRunner\include
+-ec:\users\administrator\documents\vugen\scripts\orangehrm image check\\logfile.log
+c:\users\administrator\documents\vugen\scripts\orangehrm image check\\combined_OrangeHRM image check.c
+c:\users\administrator\documents\vugen\scripts\orangehrm image check\\pre_cci.c

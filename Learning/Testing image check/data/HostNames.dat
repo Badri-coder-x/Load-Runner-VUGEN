@@ -1,0 +1,10 @@
+[hosts]
+content-signature-2.cdn.mozilla.net=
+detectportal.firefox.com=
+status.geotrust.com=
+o.pki.goog=
+push.services.mozilla.com=
+opensource-demo.orangehrmlive.com=
+ocsp.digicert.com=
+ads.mozilla.org=
+incoming.telemetry.mozilla.org=

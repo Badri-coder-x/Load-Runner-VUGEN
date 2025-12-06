@@ -1,0 +1,16 @@
+[t6]
+SnapshotXmlFile=snapshot_7.xml
+ContentType=text/html
+StepName=Custom Request: 0dd67794-3394-427d-858d-6ff4335e0123
+Total=2
+FileName1=t6.html
+FileName2=t1_1_remote-settings.UNK
+RequestHeaderFile=t6_RequestHeader.txt
+SaveSnapshotResources=1
+ResponseHeaderFile=t6_ResponseHeader.txt
+RawStepEndTime=1764841534558
+RawStepName=0dd67794-3394-427d-858d-6ff4335e0123
+RequestBodyFile=t6_RequestBody.txt
+RawStepStartTime=1764841530827
+URL1=https://incoming.telemetry.mozilla.org/submit/firefox-desktop/events/1/0dd67794-3394-427d-858d-6ff4335e0123
+URL2=https://content-signature-2.cdn.mozilla.net/g/chains/202402/remote-settings.content-signature.mozilla.org-2025-12-18-09-14-51.chain

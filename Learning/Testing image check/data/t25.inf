@@ -1,0 +1,11 @@
+[t25]
+FileName1=t25.txt
+URL1=https://incoming.telemetry.mozilla.org/submit/firefox-desktop/baseline/1/cc2d23d6-060b-485f-b58a-a8d67762cd8a
+Total=1
+RequestHeaderFile=t25_RequestHeader.txt
+RequestBodyFile=t25_RequestBody.txt
+ResponseHeaderFile=t25_ResponseHeader.txt
+ContentType=text/plain
+SnapshotXmlFile=snapshot_25.xml
+[ProtocolInfo]
+ProtocolId=QTWeb

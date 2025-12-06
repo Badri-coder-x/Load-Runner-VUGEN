@@ -1,0 +1,13 @@
+[t20]
+FileName1=t20.txt
+URL1=https://incoming.telemetry.mozilla.org/submit/firefox-desktop/health/1/dc350088-46c2-4c5c-b9ee-46be67a0e0d6
+Total=2
+RequestHeaderFile=t20_RequestHeader.txt
+RequestBodyFile=t20_RequestBody.txt
+ResponseHeaderFile=t20_ResponseHeader.txt
+ContentType=text/plain
+SnapshotXmlFile=snapshot_20.xml
+FileName2=t20_nunito-sans-v6-latin-ext_latin-regular.html
+URL2=https://opensource-demo.orangehrmlive.com/web/dist/fonts/nunito-sans-v6-latin-ext_latin-regular.woff2
+[ProtocolInfo]
+ProtocolId=QTWeb
